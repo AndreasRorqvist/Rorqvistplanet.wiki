@@ -1,1 +1,0 @@
-![Andreas Douglas Rörqvist](https://rorqvistplanet.org/#jp-carousel-8700)
